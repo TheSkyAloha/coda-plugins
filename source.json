@@ -1,0 +1,81 @@
+{
+  "name": "meizi 的 Coda 插件源",
+  "description": "酷狗音乐、波点音乐、网易云音乐、汽水音乐、QQ音乐",
+  "plugins": [
+    {
+      "id": "kugou",
+      "name": {
+        "zh-Hans": "酷狗音乐",
+        "en": "KuGou Music"
+      },
+      "version": "1.0.0",
+      "author": "coda-plugins",
+      "description": {
+        "zh-Hans": "接入酷狗音乐：扫码登录、搜索、歌单与曲库、每日推荐、私人漫游、首页推荐、排行榜、歌单广场、新碟与热门歌手、播放（标准至 Hi-Res 及蝰蛇音质）、歌词、评论、播放历史与听歌排行、云盘上传与管理、播放记录上报。",
+        "en": "KuGou Music: QR sign-in, search, library, daily picks, personal FM, home, charts, browse, playback, lyrics, comments, history, rankings, cloud drive and reporting."
+      },
+      "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/kugou.codaplugin",
+      "sha256": "166b9715b3ffcff9476cdecdbfb482872ff58bb228694a8786dbc262bdc695d7"
+    },
+    {
+      "id": "bodian",
+      "name": {
+        "zh-Hans": "波点音乐",
+        "en": "Bodian Music"
+      },
+      "version": "1.0.0",
+      "author": "coda-plugins",
+      "description": {
+        "zh-Hans": "接入波点音乐：扫码登录、搜索、歌单与曲库、首页推荐、排行榜、播放（标准至 Hi-Res 及臻品音质，含加密音频自动解密）、逐字歌词、评论与收藏。请求签名与登录流程移植自 bodian-music-api（AGPL-3.0）。",
+        "en": "Bodian Music: QR sign-in, search, library, home, charts, playback up to Hi-Res and encrypted master/spatial tiers, word-timed lyrics, comments."
+      },
+      "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/bodian.codaplugin",
+      "sha256": "6fcc44795440e638f4477ceafb79f4ebec02d9e396218f5097f957be35b20b07"
+    },
+    {
+      "id": "netease",
+      "name": {
+        "zh-Hans": "网易云音乐",
+        "en": "NetEase Cloud Music"
+      },
+      "version": "1.0.0",
+      "author": "coda-plugins",
+      "description": {
+        "zh-Hans": "接入网易云音乐：扫码登录、搜索、歌单与曲库、每日推荐、私人漫游、心动模式、首页推荐、排行榜、歌单广场、播放（标准至超清母带）、逐字歌词与翻译、评论、听歌排行、云盘上传与管理、听歌记录上报。",
+        "en": "NetEase Cloud Music: QR sign-in, search, library, daily picks, personal FM, home, charts, playback, word-timed lyrics, comments, rankings, cloud drive."
+      },
+      "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/netease.codaplugin",
+      "sha256": "e12d7790c62f89800034c5de8bffbbc6a3f8762545cea22ec80f14dec805547e"
+    },
+    {
+      "id": "qishui",
+      "name": {
+        "zh-Hans": "汽水音乐",
+        "en": "Qishui Music"
+      },
+      "version": "1.0.0",
+      "author": "coda-plugins",
+      "description": {
+        "zh-Hans": "接入汽水音乐：扫码登录、搜索、歌单与曲库、电台、排行榜、推荐与探索、播放（含加密音频自动解密）、逐字歌词、评论、收藏与歌单编辑。协议参考 guowenye/qishui-api（MIT）、libresoda（AGPL-3.0）与 SodaM 的公开签名服务。",
+        "en": "Qishui Music: QR sign-in, search, library, radios, charts, playback including encrypted streams, word-timed lyrics, comments and edits."
+      },
+      "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/qishui.codaplugin",
+      "sha256": "c4f921f5dda774a63fef608194a2fb7219305237040a333159cccf3c2aa90a76"
+    },
+    {
+      "id": "qq",
+      "name": {
+        "zh-Hans": "QQ 音乐",
+        "en": "QQ Music"
+      },
+      "version": "1.0.0",
+      "author": "coda-plugins",
+      "description": {
+        "zh-Hans": "接入 QQ 音乐：QQ 与微信扫码登录、会话自动续期、搜索、歌单与曲库、每日 30 首、猜你喜欢、雷达电台、首页推荐、动态歌单分类、排行榜与排名变动、新碟与热门歌手、播放（标准至 Hi-Res、臻品音质、臻品全景声及臻品母带，含加密音频自动解密）、歌词与翻译、评论、日/周/月/年听歌排行、微云音乐、收藏与歌单编辑。",
+        "en": "QQ Music: QQ & WeChat QR sign-in, session renewal, search, library, daily 30, radar FM, home, dynamic explore categories, charts with rank deltas, playback up to Master/Atmos including encrypted streams, lyrics, comments, listening rankings, Weiyun cloud and edits."
+      },
+      "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/qq.codaplugin",
+      "sha256": "879f11ad89e14aede6709ded75f63233d416c639229365e68e755b40c5d9c72f"
+    }
+  ]
+}
