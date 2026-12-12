@@ -2,15 +2,6 @@
   "name": "meizi 的 Coda 插件源",
   "plugins": [
     {
-      "id": "kugou",
-      "name": "酷狗音乐",
-      "version": "1.0.0",
-      "description": "接入酷狗音乐：扫码登录、搜索、歌单与曲库、每日推荐、私人漫游、首页推荐、排行榜、歌单广场、新碟与热门歌手、播放（标准至 Hi-Res 及蝰蛇音质）、歌词、评论、播放历史与听歌排行、云盘上传与管理、播放记录上报。",
-      "author": "coda-plugins",
-      "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/plugins/kugou.codaplugin",
-      "sha256": "166b9715b3ffcff9476cdecdbfb482872ff58bb228694a8786dbc262bdc695d7"
-    },
-    {
       "id": "bodian",
       "name": "波点音乐",
       "version": "1.0.0",
@@ -18,6 +9,15 @@
       "author": "coda-plugins",
       "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/plugins/bodian.codaplugin",
       "sha256": "6fcc44795440e638f4477ceafb79f4ebec02d9e396218f5097f957be35b20b07"
+    },
+    {
+      "id": "kugou",
+      "name": "酷狗音乐",
+      "version": "1.0.0",
+      "description": "接入酷狗音乐：扫码登录、搜索、歌单与曲库、每日推荐、私人漫游、首页推荐、排行榜、歌单广场、新碟与热门歌手、播放（标准至 Hi-Res 及蝰蛇音质）、歌词、评论、播放历史与听歌排行、云盘上传与管理、播放记录上报。",
+      "author": "coda-plugins",
+      "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/plugins/kugou.codaplugin",
+      "sha256": "166b9715b3ffcff9476cdecdbfb482872ff58bb228694a8786dbc262bdc695d7"
     },
     {
       "id": "netease",
