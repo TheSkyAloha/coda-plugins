@@ -9,6 +9,12 @@
 https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/index.json
 ```
 
+备用地址（GitHub 原始地址，jsDelivr 打不开时用）：
+
+```
+https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
+```
+
 当前包含：酷狗音乐、波点音乐、网易云音乐、汽水音乐、QQ音乐。
 
 ## 目录结构
@@ -37,3 +43,19 @@ coda-plugins/
 ### 删除插件
 1. 把 `plugins/` 里对应的 `.codaplugin` 移到废纸篓。
 2. 双击 `一键更新.command`，清单会自动移除该插件。
+
+> 手机端重新进入插件源即可看到最新内容；jsDelivr 缓存已由脚本自动刷新，一般几分钟内生效。
+
+## 工作原理
+
+- `build_index.py` 会读取每个 `.codaplugin`（本质是 ZIP）内的 `plugin.json`，
+  提取名称、版本、描述，并对整个文件计算 SHA256 校验值，生成 App 要求的 `index.json`。
+- 插件下载地址指向 jsDelivr：`https://cdn.jsdelivr.net/gh/用户名/仓库@分支/路径`。
+- 一键脚本在推送后调用 `purge.jsdelivr.net` 主动刷新缓存，保证更新尽快生效。
+
+## 常见问题
+
+- **双击 .command 提示无法打开 / 没有权限**：在终端执行一次
+  `chmod +x tools/一键更新.command`（本仓库已配置好，一般无需操作）。
+- **推送失败**：运行 `gh auth status` 检查登录状态，失效则执行 `gh auth login` 重新授权。
+- **想改插件源名称**：编辑 `tools/build_index.py` 顶部的 `SOURCE_NAME` 后重新运行一键更新。
