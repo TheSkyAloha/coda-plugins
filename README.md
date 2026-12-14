@@ -15,7 +15,7 @@ https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/index.json
 https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 ```
 
-当前包含：酷狗音乐 1.1.0、波点音乐 1.0.1、网易云音乐 1.1.0、汽水音乐 1.1.1、QQ音乐 1.1.0、Spotify 1.0.0、酷我音乐 1.3.0（群友提供）。
+当前包含：酷狗音乐 1.1.0、波点音乐 1.0.1、网易云音乐 1.1.0、汽水音乐 1.1.1、QQ音乐 1.1.0、Spotify 1.0.0、酷我音乐 1.3.0（群友提供）、YouTube Music 1.2.5（群友提供）。
 
 ## 目录结构
 
@@ -29,7 +29,8 @@ coda-plugins/
 │   ├── netease.codaplugin
 │   ├── bodian.codaplugin
 │   ├── spotify.codaplugin
-│   └── kuwo.codaplugin
+│   ├── kuwo.codaplugin
+│   └── youtube-music.codaplugin  # 群友提供
 └── tools/
     ├── build_index.py      # 扫描插件、计算 SHA256、生成 index.json
     └── 一键更新.command      # 双击即可完成全部更新
@@ -64,6 +65,7 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-14**：新增 YouTube Music 插件（1.2.5，群友提供，需要 Coda 0.1.7 或更高版本）。
 - **2026-12-14**：新增酷我音乐插件（1.3.0，群友提供，需要 Coda 0.1.7 或更高版本）。
 - **2026-12-14**：汽水音乐更新至 1.1.1。
 - **2026-12-14**：新增 Spotify 插件（1.0.0，需要 Coda 0.1.7 或更高版本）。
