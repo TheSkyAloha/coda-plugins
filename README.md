@@ -24,7 +24,7 @@ https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 - QQ音乐 1.1.0
 - Spotify 1.0.0
 - 酷我音乐 1.20.0（群友提供）
-- YouTube Music 1.2.8（群友提供）
+- YouTube Music 1.2.9（群友提供，作者 FeoEarth）
 - Apple Music 0.2.18（作者锅小洋，群友提供）
 - 咪咕音乐 0.9.2（群友提供）
 
@@ -77,6 +77,8 @@ coda-plugins/
 - **想改插件源名称**：编辑 `tools/build_index.py` 顶部的 `SOURCE_NAME` 后重新运行一键更新。
 
 ## 版本记录
+
+- **2026-12-16**：YouTube Music 更新至 1.2.9（群友提供，作者 FeoEarth，需要 Coda 0.1.7 或更高版本）。
 
 - **2026-12-15**：新增咪咕音乐插件（0.9.2，群友提供；短信验证码与咪咕通行证扫码登录、搜索、歌词与试听地址解析）、YouTube Music 更新至 1.2.8（群友提供，需要 Coda 0.1.7 或更高版本）。
 - **2026-12-15**：新增 Apple Music 插件（0.2.18，作者锅小洋，群友提供；通过网页会话登录同步资料库、歌单、收藏专辑与关注歌手，AM 曲目受 FairPlay 保护，无法在 Coda 内播放）。
