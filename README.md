@@ -15,7 +15,17 @@ https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/index.json
 https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 ```
 
-当前包含：酷狗音乐 1.1.0、波点音乐 1.0.1、网易云音乐 1.1.0、汽水音乐 1.1.1、QQ音乐 1.1.0、Spotify 1.0.0、酷我音乐 1.20.0（群友提供）、YouTube Music 1.2.6（群友提供）、Apple Music 0.2.18（作者锅小洋，群友提供）。
+当前包含：
+
+- 酷狗音乐 1.1.0
+- 波点音乐 1.0.1
+- 网易云音乐 1.1.0
+- 汽水音乐 1.1.1
+- QQ音乐 1.1.0
+- Spotify 1.0.0
+- 酷我音乐 1.20.0（群友提供）
+- YouTube Music 1.2.6（群友提供）
+- Apple Music 0.2.18（作者锅小洋，群友提供）
 
 ## 目录结构
 
