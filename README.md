@@ -15,7 +15,7 @@ https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/index.json
 https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 ```
 
-当前包含：酷狗音乐 1.1.0、波点音乐 1.0.1、网易云音乐 1.1.0、汽水音乐 1.1.1、QQ音乐 1.1.0、Spotify 1.0.0、酷我音乐 1.20.0（群友提供）、YouTube Music 1.2.6（群友提供）、Apple Music 0.2.18（群友提供）。
+当前包含：酷狗音乐 1.1.0、波点音乐 1.0.1、网易云音乐 1.1.0、汽水音乐 1.1.1、QQ音乐 1.1.0、Spotify 1.0.0、酷我音乐 1.20.0（群友提供）、YouTube Music 1.2.6（群友提供）、Apple Music 0.2.18（作者锅小洋，群友提供）。
 
 ## 目录结构
 
@@ -31,7 +31,7 @@ coda-plugins/
 │   ├── spotify.codaplugin
 │   ├── kuwo.codaplugin          # 群友提供
 │   ├── youtube-music.codaplugin  # 群友提供
-│   └── applemusic.codaplugin     # 群友提供
+│   └── applemusic.codaplugin     # 作者锅小洋，群友提供
 └── tools/
     ├── build_index.py      # 扫描插件、计算 SHA256、生成 index.json
     └── 一键更新.command      # 双击即可完成全部更新
@@ -66,7 +66,7 @@ coda-plugins/
 
 ## 版本记录
 
-- **2026-12-15**：新增 Apple Music 插件（0.2.18，群友提供；通过网页会话登录同步资料库、歌单、收藏专辑与关注歌手，AM 曲目受 FairPlay 保护，无法在 Coda 内播放）。
+- **2026-12-15**：新增 Apple Music 插件（0.2.18，作者锅小洋，群友提供；通过网页会话登录同步资料库、歌单、收藏专辑与关注歌手，AM 曲目受 FairPlay 保护，无法在 Coda 内播放）。
 - **2026-12-15**：酷我音乐更新至 1.20.0（群友提供）、YouTube Music 更新至 1.2.6（群友提供），均需要 Coda 0.1.7 或更高版本。
 - **2026-12-15**：酷我音乐更新至 1.13.0（群友提供，需要 Coda 0.1.7 或更高版本）。
 - **2026-12-14**：新增 YouTube Music 插件（1.2.5，群友提供，需要 Coda 0.1.7 或更高版本）。
