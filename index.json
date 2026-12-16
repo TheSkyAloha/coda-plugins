@@ -11,6 +11,15 @@
       "sha256": "efd1e134efbc89b4e30641342d498c062eb37d2340d8bfc003cbd7179eda80ad"
     },
     {
+      "id": "asmrgay",
+      "name": "ASMR 基佬中心",
+      "version": "1.0.0",
+      "description": "浏览并播放 ASMR 基佬中心（asmrgay）网盘里的音声：按分类和社团浏览、搜索歌曲与文件夹、按文件夹整体播放。无需登录，也不用账号；站点由第三方维护，内容、可用性与镜像域名随时可能变化，部分作品为成人向，请自行留意。",
+      "author": "coda-plugins",
+      "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/plugins/asmrgay.codaplugin",
+      "sha256": "686128fa9fbd795864c291622da48f437beb8bda7ee60e1a0ba0cdcb2877f814"
+    },
+    {
       "id": "bodian",
       "name": "波点音乐",
       "version": "1.0.1",
