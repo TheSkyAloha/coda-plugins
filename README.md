@@ -28,6 +28,7 @@ https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 - Apple Music 0.2.19（作者锅小洋，群友提供）
 - 咪咕音乐 0.9.2（群友提供）
 - ASMR 基佬中心 1.0.0（纯杂耍）
+- Bilibili 1.2.4（群友提供，作者 FeoEarth）
 
 ## 目录结构
 
@@ -45,7 +46,8 @@ coda-plugins/
 │   ├── youtube-music.codaplugin  # 群友提供
 │   ├── applemusic.codaplugin     # 作者锅小洋，群友提供
 │   ├── migu.codaplugin           # 群友提供
-│   └── asmrgay.codaplugin        # 纯杂耍
+│   ├── asmrgay.codaplugin        # 纯杂耍
+│   └── bilibili.codaplugin       # 群友提供，作者 FeoEarth
 └── tools/
     ├── build_index.py      # 扫描插件、计算 SHA256、生成 index.json
     └── 一键更新.command      # 双击即可完成全部更新
@@ -80,6 +82,7 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-17**：新增 Bilibili 插件（1.2.4，群友提供，作者 FeoEarth，需要 Coda 0.1.7 或更高版本；听哔哩哔哩音乐区、热歌、合集与多 P 视频，支持短信登录、扫码登录和收藏夹同步）。
 - **2026-12-16**：新增 ASMR 基佬中心插件（1.0.0，纯杂耍，需要 Coda 0.1.6 或更高版本；浏览并播放第三方网盘音声，无需登录，部分作品为成人向）。
 - 2026-12-16：Apple Music 更新到 0.2.19（群友提供，作者锅小洋）。
 

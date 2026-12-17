@@ -20,6 +20,15 @@
       "sha256": "686128fa9fbd795864c291622da48f437beb8bda7ee60e1a0ba0cdcb2877f814"
     },
     {
+      "id": "bilibili",
+      "name": "Bilibili",
+      "version": "1.2.4",
+      "description": "听哔哩哔哩音乐区、热歌、合集与多 P 视频，支持短信登录、扫码登录和收藏夹同步。",
+      "author": "FeoEarth",
+      "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/plugins/bilibili.codaplugin",
+      "sha256": "e26ef5d41e210b07e66ba476999bd4e7694ed96d5c0d4580bc8afc710227dcf5"
+    },
+    {
       "id": "bodian",
       "name": "波点音乐",
       "version": "1.0.1",
