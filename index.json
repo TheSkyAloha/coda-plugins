@@ -4,11 +4,11 @@
     {
       "id": "applemusic",
       "name": "Apple Music",
-      "version": "0.2.19",
-      "description": "通过 Apple Music 网页会话登录，同步资料库、歌单、收藏专辑与关注歌手。AM 曲目受 FairPlay 保护，无法在 Coda 内播放。",
+      "version": "0.8.6",
+      "description": "通过 Apple Music 网页会话登录，同步资料库、歌单、收藏专辑与关注歌手。播放时插件自己到网易云 / 咪咕找同一录音的完整音频，歌词也跟着实际出声的那条录音取，都没有再交回宿主换源。",
       "author": "锅小洋",
       "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/plugins/applemusic.codaplugin",
-      "sha256": "efd1e134efbc89b4e30641342d498c062eb37d2340d8bfc003cbd7179eda80ad"
+      "sha256": "00a5c52cc9cc13cbb191953594182a4e7baf7755a9f7522720748de43b0616b2"
     },
     {
       "id": "asmrgay",
