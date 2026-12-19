@@ -2,6 +2,15 @@
   "name": "meizi 的 Coda 插件源",
   "plugins": [
     {
+      "id": "aloha-channels",
+      "name": "映匣",
+      "version": "2.3.4",
+      "description": "映匣：只做播放解析——运行时读取 bright-harbor.pages.dev/v1/tvbox.json 的 yingxiaMusic，全部六个通道咪咕/念心/VKeys/GD音乐台/星海/HYW 按源的 order/primaries 顺序解析，不删减；HYW 填密钥后启用。GD音乐台仅限个人非商业、每5分钟50次；星海只在其他通道失败时用。内容目录（QQ/网易/酷我/咪咕/Apple 搜索、排行榜、推荐歌单、新专辑、专辑与歌手、歌词）在宿主本身，按映匣；安装后来源与账号音乐类的推荐音源对应这里的渠道。无登录。",
+      "author": "Aloha",
+      "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/plugins/aloha-channels.codaplugin",
+      "sha256": "cbcd6f70bae8781d37f9b0b827eb6daf3d813bb0f71f28f5cea16dc92049b717"
+    },
+    {
       "id": "applemusic",
       "name": "Apple Music",
       "version": "1.4.9",
