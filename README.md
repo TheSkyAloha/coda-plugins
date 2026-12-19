@@ -32,6 +32,7 @@ https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 - 映匣 2.3.4（群友提供，作者 Aloha）
 - Apple Music 国区 1.4.9（作者锅小洋，群友提供）
 - Emby 1.0.6（群友提供，作者 FeoEarth）
+- YouTube 1.3.23（群友提供，作者 Aloha）
 
 ## 目录结构
 
@@ -53,7 +54,8 @@ coda-plugins/
 │   ├── bilibili.codaplugin       # 群友提供，作者 FeoEarth
 │   ├── aloha-channels.codaplugin  # 群友提供，作者 Aloha
 │   ├── applemusic-cn.codaplugin  # 作者锅小洋，群友提供
-│   └── emby.codaplugin          # 群友提供，作者 FeoEarth
+│   ├── emby.codaplugin          # 群友提供，作者 FeoEarth
+│   └── youtube.codaplugin       # 群友提供，作者 Aloha
 └── tools/
     ├── build_index.py      # 扫描插件、计算 SHA256、生成 index.json
     └── 一键更新.command      # 双击即可完成全部更新
@@ -88,6 +90,7 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-19**：新增 YouTube 插件（1.3.23，群友提供，作者 Aloha，需要 Coda 0.1.7 或更高版本；可收藏公开播放列表，支持搜索、登录、音乐库、推荐、探索、歌词与评论，未登录也可游客使用）。
 - **2026-12-19**：新增 Emby 插件（1.0.6，群友提供，作者 FeoEarth，需要 Coda 0.1.7 或更高版本；用服务器账号或 Emby Connect 听音乐和视频，支持搜索、专辑、歌手、只读歌单和收藏）。
 - **2026-12-19**：新增 Apple Music 国区插件（1.4.9，群友提供，作者锅小洋；目录固定取中国大陆区，登录外区账号也显示国区资源，资料库仍是账号自己的）。
 - **2026-12-19**：新增映匣插件（2.3.4，群友提供，作者 Aloha；只做播放解析，六个通道按源顺序解析，无需登录）。
