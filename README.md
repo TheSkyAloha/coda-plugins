@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 - Spotify 1.0.0
 - 酷我音乐 1.20.6（群友提供）
 - YouTube Music 1.2.9（群友提供，作者 FeoEarth）
-- Apple Music 0.8.6（作者锅小洋，群友提供）
+- Apple Music 1.4.9（作者锅小洋，群友提供）
 - 咪咕音乐 0.9.6（群友提供）
 - ASMR 基佬中心 1.0.0（纯杂耍）
 - Bilibili 1.2.6（群友提供，作者 FeoEarth）
@@ -82,6 +82,7 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-19**：Apple Music 更新至 1.4.9（群友提供，作者锅小洋；昵称后显示账号真实区服，播放时到网易云 / 咪咕 / QQ 找同一录音的完整音频，30 秒试听碎片拒收并交回宿主换源，同艺人现场版标注「· 现场版」兜底，不跨艺人放翻唱）。
 - **2026-12-18**：Bilibili 更新至 1.2.6（群友提供，作者 FeoEarth，需要 Coda 0.1.7 或更高版本）。
 - **2026-12-18**：Apple Music 更新至 0.8.6（群友提供，作者锅小洋；播放时插件自己到网易云 / 咪咕找同一录音的完整音频出声，歌词取同一条录音，都没有再交回宿主换源）。
 - **2026-12-17**：Bilibili 更新至 1.2.5（群友提供，作者 FeoEarth，需要 Coda 0.1.7 或更高版本）。
