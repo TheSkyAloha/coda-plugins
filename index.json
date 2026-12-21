@@ -85,11 +85,11 @@
     {
       "id": "migu",
       "name": "咪咕音乐",
-      "version": "0.9.6",
-      "description": "接入咪咕音乐，登录支持短信验证码（RSA 加密手机号与验证码、图形码兜底）与咪咕通行证扫码两种方式，并提供登录态保活与校验、会员状态读取、搜索、歌曲信息与歌词、试听地址解析。登录模块按 QQ 音乐 / 酷狗插件的 auth@1 契约实现。",
+      "version": "0.9.7",
+      "description": "接入咪咕音乐，登录支持短信验证码（RSA 加密手机号与验证码、图形码兜底）与咪咕通行证扫码两种方式，并提供登录态保活与校验、会员状态读取、搜索、歌曲信息与歌词、试听地址解析。登录模块按 QQ 音乐 / 酷狗插件的 auth@1 契约实现。取流后按文件体积与时长反算实际码率，档位明显虚高（如无权限时咪咕只给 128kbps 试听）就按真实档位标注，避免被宿主当成母带缓存。",
       "author": "coda-plugins",
       "url": "https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/plugins/migu.codaplugin",
-      "sha256": "5cf5ab6a8b0744b4011800ed94435f4a13b9c2111d0aa6b999766ec9582469c1"
+      "sha256": "a995dc115acf8556e928f9d8e149977ef602c12e32f14a3db78252304aac3738"
     },
     {
       "id": "netease",
