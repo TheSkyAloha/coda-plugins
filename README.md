@@ -1,12 +1,18 @@
 # meizi 的 Coda 插件源
 
-为音乐 App **Coda** 提供的个人插件源，托管在 GitHub，通过 gh-proxy 加速地址分发。
+为音乐 App **Coda** 提供的个人插件源，托管在 GitHub、通过 jsDelivr CDN 全球加速分发。
 **只要不删除本仓库，插件源地址永久有效。**
 
 ## 插件源地址（在 App「添加插件源」中填写）
 
 ```
-https://gh-proxy.org/https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
+https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/index.json
+```
+
+备用地址（GitHub 原始地址，jsDelivr 打不开时用）：
+
+```
+https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 ```
 
 当前包含：
@@ -60,19 +66,20 @@ coda-plugins/
 ### 新增 / 更新插件
 1. 把新的（或更新版本的）`.codaplugin` 文件拖进 `plugins/` 文件夹，同名直接覆盖。
 2. 双击运行 `tools/一键更新.command`。
-3. 等待提示「更新完成」即可，脚本会自动生成清单并上传。
+3. 等待提示「更新完成」即可，脚本会自动生成清单、上传并刷新 CDN 缓存。
 
 ### 删除插件
 1. 把 `plugins/` 里对应的 `.codaplugin` 移到废纸篓。
 2. 双击 `一键更新.command`，清单会自动移除该插件。
 
-> 手机端重新进入插件源即可看到最新内容。
+> 手机端重新进入插件源即可看到最新内容；jsDelivr 缓存已由脚本自动刷新，一般几分钟内生效。
 
 ## 工作原理
 
 - `build_index.py` 会读取每个 `.codaplugin`（本质是 ZIP）内的 `plugin.json`，
   提取名称、版本、描述，并对整个文件计算 SHA256 校验值，生成 App 要求的 `index.json`。
-- 插件下载地址指向 gh-proxy 加速地址：`https://gh-proxy.org/https://raw.githubusercontent.com/用户名/仓库/分支/路径`。
+- 插件下载地址指向 jsDelivr：`https://cdn.jsdelivr.net/gh/用户名/仓库@分支/路径`。
+- 一键脚本在推送后调用 `purge.jsdelivr.net` 主动刷新缓存，保证更新尽快生效。
 
 ## 常见问题
 
@@ -83,8 +90,6 @@ coda-plugins/
 
 ## 版本记录
 
-- **2026-12-23**：插件源主链接改用 gh-proxy 加速地址，index 内插件下载地址同步改 gh-proxy。
-- **2026-12-23**：插件源主链接改用 GitHub 原始地址（raw），不再使用加速分发，index 内插件下载地址同步改 raw，避免缓存新旧不一致导致 SHA-256 校验失败。
 - **2026-12-23**：Apple Music 更新至 5.2.0（群友提供，作者锅小洋；见插件说明）。
 - **2026-12-23**：Apple Music 更新至 5.1.5（群友提供，作者锅小洋；音质长按四档全列、狂暴模式等，见插件说明）。
 - **2026-12-22**：Apple Music 更新至 5.1.4（群友提供，作者锅小洋；音质长按四档全列、狂暴模式等，见插件说明）。

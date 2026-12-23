@@ -3,7 +3,7 @@
 """
 Coda 插件源构建脚本
 作用：扫描 plugins/ 目录下所有 .codaplugin，自动提取插件信息、计算 SHA256，
-      生成 gh-proxy 加速地址版的 index.json。
+      生成 jsDelivr 永久链接版的 index.json。
 用法：python3 build_index.py
 """
 import os
@@ -53,11 +53,11 @@ def read_plugin_meta(path):
             return json.loads(fp.read().decode("utf-8"))
 
 
-def raw_url(file_name):
+def jsdelivr_url(file_name):
     rel = f"{PLUGIN_DIR_NAME}/{file_name}"
     # quote 保留 /，对中文、空格等做编码
     encoded = quote(rel, safe="/")
-    return f"https://gh-proxy.org/https://raw.githubusercontent.com/{OWNER}/{REPO}/{BRANCH}/{encoded}"
+    return f"https://cdn.jsdelivr.net/gh/{OWNER}/{REPO}@{BRANCH}/{encoded}"
 
 
 def main():
@@ -87,7 +87,7 @@ def main():
                 "version": version,
                 "description": local_text(meta.get("description")),
                 "author": str(meta.get("author", "")),
-                "url": raw_url(file_name),
+                "url": jsdelivr_url(file_name),
                 "sha256": sha256_of_file(full),
             }
             entries.append(entry)
