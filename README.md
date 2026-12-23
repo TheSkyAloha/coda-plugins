@@ -1,12 +1,12 @@
 # meizi 的 Coda 插件源
 
-为音乐 App **Coda** 提供的个人插件源，托管在 GitHub，通过 GitHub 原始地址分发。
+为音乐 App **Coda** 提供的个人插件源，托管在 GitHub，通过 gh-proxy 加速地址分发。
 **只要不删除本仓库，插件源地址永久有效。**
 
 ## 插件源地址（在 App「添加插件源」中填写）
 
 ```
-https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
+https://gh-proxy.org/https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 ```
 
 当前包含：
@@ -72,7 +72,7 @@ coda-plugins/
 
 - `build_index.py` 会读取每个 `.codaplugin`（本质是 ZIP）内的 `plugin.json`，
   提取名称、版本、描述，并对整个文件计算 SHA256 校验值，生成 App 要求的 `index.json`。
-- 插件下载地址指向 GitHub 原始地址：`https://raw.githubusercontent.com/用户名/仓库/分支/路径`。
+- 插件下载地址指向 gh-proxy 加速地址：`https://gh-proxy.org/https://raw.githubusercontent.com/用户名/仓库/分支/路径`。
 
 ## 常见问题
 
@@ -83,6 +83,7 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-23**：插件源主链接改用 gh-proxy 加速地址，index 内插件下载地址同步改 gh-proxy。
 - **2026-12-23**：插件源主链接改用 GitHub 原始地址（raw），不再使用加速分发，index 内插件下载地址同步改 raw，避免缓存新旧不一致导致 SHA-256 校验失败。
 - **2026-12-23**：Apple Music 更新至 5.2.0（群友提供，作者锅小洋；见插件说明）。
 - **2026-12-23**：Apple Music 更新至 5.1.5（群友提供，作者锅小洋；音质长按四档全列、狂暴模式等，见插件说明）。
