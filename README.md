@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 - Spotify 1.0.0
 - 酷我音乐 1.20.6（群友提供）
 - YouTube Music 1.2.9（群友提供，作者 FeoEarth）
-- Apple Music 5.1.5（作者锅小洋，群友提供）
+- Apple Music 5.2.0（作者锅小洋，群友提供）
 - 咪咕音乐 0.9.7（群友提供）
 - ASMR 基佬中心 1.0.0（纯杂耍）
 - Bilibili 1.2.6（群友提供，作者 FeoEarth）
@@ -90,6 +90,7 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-23**：Apple Music 更新至 5.2.0（群友提供，作者锅小洋；见插件说明）。
 - **2026-12-23**：Apple Music 更新至 5.1.5（群友提供，作者锅小洋；音质长按四档全列、狂暴模式等，见插件说明）。
 - **2026-12-22**：Apple Music 更新至 5.1.4（群友提供，作者锅小洋；音质长按四档全列、狂暴模式等，见插件说明）。
 - **2026-12-22**：Apple Music 更新至 4.9.6（群友提供，作者锅小洋；上游说明未变，应为内部修复）。
