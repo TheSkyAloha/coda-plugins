@@ -3,7 +3,8 @@
 """
 Coda 插件源构建脚本
 作用：扫描 plugins/ 目录下所有 .codaplugin，自动提取插件信息、计算 SHA256，
-      生成 jsDelivr 永久链接版的 index.json。
+      生成 GitHub raw 直链版的 index.json（与上游 GJY1026 相同的 raw 模式），
+      同时生成国内备用版 index-ghproxy.json（索引与插件包均走 gh-proxy）。
 用法：python3 build_index.py
 """
 import os
@@ -26,6 +27,7 @@ TOOLS_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT_DIR = os.path.dirname(TOOLS_DIR)
 PLUGINS_DIR = os.path.join(ROOT_DIR, PLUGIN_DIR_NAME)
 INDEX_PATH = os.path.join(ROOT_DIR, "index.json")
+GH_PROXY_INDEX_PATH = os.path.join(ROOT_DIR, "index-ghproxy.json")
 
 
 def local_text(value):
@@ -53,11 +55,16 @@ def read_plugin_meta(path):
             return json.loads(fp.read().decode("utf-8"))
 
 
-def jsdelivr_url(file_name):
+def raw_url(file_name):
     rel = f"{PLUGIN_DIR_NAME}/{file_name}"
     # quote 保留 /，对中文、空格等做编码
     encoded = quote(rel, safe="/")
-    return f"https://cdn.jsdelivr.net/gh/{OWNER}/{REPO}@{BRANCH}/{encoded}"
+    return f"https://raw.githubusercontent.com/{OWNER}/{REPO}/{BRANCH}/{encoded}"
+
+
+def gh_proxy_url(file_name):
+    """国内备用下载地址：gh-proxy 转发 GitHub raw 文件。"""
+    return "https://gh-proxy.org/" + raw_url(file_name)[len("https://"):]
 
 
 def main():
@@ -87,7 +94,7 @@ def main():
                 "version": version,
                 "description": local_text(meta.get("description")),
                 "author": str(meta.get("author", "")),
-                "url": jsdelivr_url(file_name),
+                "url": raw_url(file_name),
                 "sha256": sha256_of_file(full),
             }
             entries.append(entry)
@@ -101,7 +108,19 @@ def main():
         json.dump(index, f, ensure_ascii=False, indent=2)
         f.write("\n")
 
+    backup_entries = []
+    for entry in entries:
+        backup_entry = dict(entry)
+        file_name = entry["url"].rsplit("/", 1)[-1]
+        backup_entry["url"] = gh_proxy_url(file_name)
+        backup_entries.append(backup_entry)
+    backup_index = {"name": SOURCE_NAME + "（国内备用）", "plugins": backup_entries}
+    with open(GH_PROXY_INDEX_PATH, "w", encoding="utf-8") as f:
+        json.dump(backup_index, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
     print(f"\n已生成 {len(entries)} 个插件的索引：{INDEX_PATH}")
+    print(f"已生成国内备用索引：{GH_PROXY_INDEX_PATH}")
 
 
 if __name__ == "__main__":

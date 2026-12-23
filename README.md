@@ -1,18 +1,18 @@
 # meizi 的 Coda 插件源
 
-为音乐 App **Coda** 提供的个人插件源，托管在 GitHub、通过 jsDelivr CDN 全球加速分发。
+为音乐 App **Coda** 提供的个人插件源，托管在 GitHub、通过 GitHub raw 直链分发（与上游 GJY1026 插件源相同的 raw 模式，更新后立即生效，不等 CDN 缓存）；另有国内备用地址，索引与插件包均经 gh-proxy 转发，不用加速器也能下载。
 **只要不删除本仓库，插件源地址永久有效。**
 
 ## 插件源地址（在 App「添加插件源」中填写）
 
 ```
-https://cdn.jsdelivr.net/gh/meizijiu-18/coda-plugins@main/index.json
-```
-
-备用地址（GitHub 原始地址，jsDelivr 打不开时用）：
-
-```
 https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
+```
+
+国内备用地址（不用加速器时用这个，插件包下载也走 gh-proxy）：
+
+```
+https://gh-proxy.org/raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index-ghproxy.json
 ```
 
 当前包含：
@@ -25,12 +25,11 @@ https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 - Spotify 1.0.0
 - 酷我音乐 1.20.6（群友提供）
 - YouTube Music 1.2.9（群友提供，作者 FeoEarth）
-- Apple Music 5.1.5（作者锅小洋，群友提供）
+- Apple Music 5.2.0（作者锅小洋，群友提供）
 - 咪咕音乐 0.9.7（群友提供）
 - ASMR 基佬中心 1.0.0（纯杂耍）
 - Bilibili 1.2.6（群友提供，作者 FeoEarth）
 - 映匣 2.4.0（群友提供，作者 Aloha）
-- Apple Music 国区 1.9.2（作者锅小洋，群友提供）
 - Emby 1.0.6（群友提供，作者 FeoEarth）
 - YouTube 1.3.30（群友提供，作者 Aloha）
 
@@ -38,7 +37,8 @@ https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 
 ```
 coda-plugins/
-├── index.json              # 插件源清单（由脚本自动生成，勿手动改）
+├── index.json              # 插件源清单（raw 版，由脚本自动生成，勿手动改）
+├── index-ghproxy.json      # 国内备用清单（gh-proxy 版，由脚本自动生成，勿手动改）
 ├── plugins/                # 所有插件放这里（.codaplugin）
 │   ├── kugou.codaplugin
 │   ├── qq.codaplugin
@@ -53,11 +53,10 @@ coda-plugins/
 │   ├── asmrgay.codaplugin        # 纯杂耍
 │   ├── bilibili.codaplugin       # 群友提供，作者 FeoEarth
 │   ├── aloha-channels.codaplugin  # 群友提供，作者 Aloha
-│   ├── applemusic-cn.codaplugin  # 作者锅小洋，群友提供
 │   ├── emby.codaplugin          # 群友提供，作者 FeoEarth
 │   └── youtube.codaplugin       # 群友提供，作者 Aloha
 └── tools/
-    ├── build_index.py      # 扫描插件、计算 SHA256、生成 index.json
+    ├── build_index.py      # 扫描插件、计算 SHA256、生成 index.json 与 index-ghproxy.json
     └── 一键更新.command      # 双击即可完成全部更新
 ```
 
@@ -66,20 +65,20 @@ coda-plugins/
 ### 新增 / 更新插件
 1. 把新的（或更新版本的）`.codaplugin` 文件拖进 `plugins/` 文件夹，同名直接覆盖。
 2. 双击运行 `tools/一键更新.command`。
-3. 等待提示「更新完成」即可，脚本会自动生成清单、上传并刷新 CDN 缓存。
+3. 等待提示「更新完成」即可，脚本会自动生成清单并上传。
 
 ### 删除插件
 1. 把 `plugins/` 里对应的 `.codaplugin` 移到废纸篓。
 2. 双击 `一键更新.command`，清单会自动移除该插件。
 
-> 手机端重新进入插件源即可看到最新内容；jsDelivr 缓存已由脚本自动刷新，一般几分钟内生效。
+> 手机端重新进入插件源即可看到最新内容；raw 直链更新后立即生效，无需等缓存。国内备用地址的索引与插件包均经 gh-proxy 转发，不用加速器也能下载。
 
 ## 工作原理
 
 - `build_index.py` 会读取每个 `.codaplugin`（本质是 ZIP）内的 `plugin.json`，
   提取名称、版本、描述，并对整个文件计算 SHA256 校验值，生成 App 要求的 `index.json`。
-- 插件下载地址指向 jsDelivr：`https://cdn.jsdelivr.net/gh/用户名/仓库@分支/路径`。
-- 一键脚本在推送后调用 `purge.jsdelivr.net` 主动刷新缓存，保证更新尽快生效。
+- 插件下载地址指向 GitHub raw 直链：`https://raw.githubusercontent.com/用户名/仓库/分支/路径`，与上游 GJY1026 插件源相同，推送后立即生效。
+- 脚本同时生成 `index-ghproxy.json` 国内备用清单：备用地址经 gh-proxy 读取该清单，清单内每个插件包的下载地址也经 gh-proxy 转发，SHA256 与主清单完全相同。
 
 ## 常见问题
 
@@ -90,6 +89,10 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-23**：新增国内备用插件源地址（gh-proxy 转发，索引与插件包均不用加速器可下载）；主地址保留 GitHub raw 直链，两个清单内容与 SHA256 相同。
+- **2026-12-23**：插件源分发方式改为与上游 GJY1026 相同的 GitHub raw 直链模式（索引与插件包均为 raw 地址），不再使用 jsDelivr CDN，更新后立即生效、不用等缓存刷新。
+- **2026-12-23**：删除 Apple Music 国区插件，插件源现共 15 个。
+- **2026-12-23**：Apple Music 更新至 5.2.0（群友提供，作者锅小洋；见插件说明）。
 - **2026-12-23**：Apple Music 更新至 5.1.5（群友提供，作者锅小洋；音质长按四档全列、狂暴模式等，见插件说明）。
 - **2026-12-22**：Apple Music 更新至 5.1.4（群友提供，作者锅小洋；音质长按四档全列、狂暴模式等，见插件说明）。
 - **2026-12-22**：Apple Music 更新至 4.9.6（群友提供，作者锅小洋；上游说明未变，应为内部修复）。
