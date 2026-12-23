@@ -1,7 +1,7 @@
 #!/bin/bash
 # ============================================================
 # Coda 插件源 · 一键更新（双击运行）
-# 自动完成：扫描插件 → 生成 index.json → 提交推送 GitHub → 刷新 CDN 缓存
+# 自动完成：扫描插件 → 生成 index.json → 提交推送 GitHub
 # ============================================================
 
 # 定位仓库根目录（本脚本位于 tools/ 内）
@@ -12,6 +12,7 @@ cd "$ROOT_DIR" || exit 1
 OWNER="meizijiu-18"
 REPO="coda-plugins"
 BRANCH="main"
+SOURCE_URL="https://gh-proxy.org/https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json"
 
 pause() {
     echo
@@ -53,12 +54,6 @@ if ! git push origin "$BRANCH"; then
     exit 1
 fi
 
-echo
-for f in plugins/*.codaplugin; do
-    [ -e "$f" ] || continue
-    ENC="$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$f")"
-done
-echo "  · 全部插件缓存已刷新"
 
 echo
 echo "============================================================"
