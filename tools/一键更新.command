@@ -12,7 +12,6 @@ cd "$ROOT_DIR" || exit 1
 OWNER="meizijiu-18"
 REPO="coda-plugins"
 BRANCH="main"
-SOURCE_URL="https://cdn.jsdelivr.net/gh/$OWNER/$REPO@$BRANCH/index.json"
 
 pause() {
     echo
@@ -54,14 +53,10 @@ if ! git push origin "$BRANCH"; then
     exit 1
 fi
 
-# ---------- 4. 刷新 jsDelivr 缓存 ----------
 echo
-echo "[4/4] 刷新 jsDelivr CDN 缓存 ..."
-curl -s "https://purge.jsdelivr.net/gh/$OWNER/$REPO@$BRANCH/index.json" >/dev/null && echo "  · index.json 已刷新"
 for f in plugins/*.codaplugin; do
     [ -e "$f" ] || continue
     ENC="$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$f")"
-    curl -s "https://purge.jsdelivr.net/gh/$OWNER/$REPO@$BRANCH/$ENC" >/dev/null
 done
 echo "  · 全部插件缓存已刷新"
 
