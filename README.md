@@ -30,7 +30,6 @@ https://raw.githubusercontent.com/meizijiu-18/coda-plugins/main/index.json
 - ASMR 基佬中心 1.0.0（纯杂耍）
 - Bilibili 1.2.6（群友提供，作者 FeoEarth）
 - 映匣 2.4.0（群友提供，作者 Aloha）
-- Apple Music 国区 1.9.2（作者锅小洋，群友提供）
 - Emby 1.0.6（群友提供，作者 FeoEarth）
 - YouTube 1.3.30（群友提供，作者 Aloha）
 
@@ -53,7 +52,6 @@ coda-plugins/
 │   ├── asmrgay.codaplugin        # 纯杂耍
 │   ├── bilibili.codaplugin       # 群友提供，作者 FeoEarth
 │   ├── aloha-channels.codaplugin  # 群友提供，作者 Aloha
-│   ├── applemusic-cn.codaplugin  # 作者锅小洋，群友提供
 │   ├── emby.codaplugin          # 群友提供，作者 FeoEarth
 │   └── youtube.codaplugin       # 群友提供，作者 Aloha
 └── tools/
@@ -90,6 +88,7 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-23**：删除 Apple Music 国区插件（Apple Music 已支持换区 / 跟随账号地区，国区版不再需要），插件源现共 15 个。
 - **2026-12-23**：Apple Music 更新至 5.2.0（群友提供，作者锅小洋；见插件说明）。
 - **2026-12-23**：Apple Music 更新至 5.1.5（群友提供，作者锅小洋；音质长按四档全列、狂暴模式等，见插件说明）。
 - **2026-12-22**：Apple Music 更新至 5.1.4（群友提供，作者锅小洋；音质长按四档全列、狂暴模式等，见插件说明）。
