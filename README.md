@@ -25,7 +25,7 @@ https://gh-proxy.org/raw.githubusercontent.com/meizijiu-18/coda-plugins/main/ind
 - Spotify 1.0.0
 - 酷我音乐 1.20.6（群友提供）
 - YouTube Music 1.2.9（群友提供，作者 FeoEarth）
-- Apple Music 5.2.7（作者锅小洋，群友提供）
+- Apple Music 5.2.9（作者锅小洋，群友提供）
 - 咪咕音乐 0.9.7（群友提供）
 - ASMR 基佬中心 1.0.0（纯杂耍）
 - Bilibili 1.2.6（群友提供，作者 FeoEarth）
@@ -89,6 +89,7 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-24**：Apple Music 更新至 5.2.9（群友提供，作者锅小洋；见插件说明）。
 - **2026-12-23**：Apple Music 更新至 5.2.7（群友提供，作者锅小洋；见插件说明）。
 - **2026-12-23**：新增国内备用插件源地址（gh-proxy 转发，索引与插件包均不用加速器可下载）；主地址保留 GitHub raw 直链，两个清单内容与 SHA256 相同。
 - **2026-12-23**：插件源分发方式改为与上游 GJY1026 相同的 GitHub raw 直链模式（索引与插件包均为 raw 地址），不再使用 jsDelivr CDN，更新后立即生效、不用等缓存刷新。
