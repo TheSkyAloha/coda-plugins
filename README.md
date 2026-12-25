@@ -33,6 +33,7 @@ https://gh-proxy.org/raw.githubusercontent.com/meizijiu-18/coda-plugins/main/ind
 - Emby 1.0.6（群友提供，作者 FeoEarth）
 - YouTube 1.3.30（群友提供，作者 Aloha）
 - 我的服务器 1.1.0（群友提供，作者 HAo Studio）
+- 网易云播客 1.0.0（群友提供，作者 HAo Studio）
 
 ## 目录结构
 
@@ -56,7 +57,8 @@ coda-plugins/
 │   ├── aloha-channels.codaplugin  # 群友提供，作者 Aloha
 │   ├── emby.codaplugin          # 群友提供，作者 FeoEarth
 │   ├── youtube.codaplugin       # 群友提供，作者 Aloha
-│   └── myserver.codaplugin      # 群友提供，作者 HAo Studio
+│   ├── myserver.codaplugin      # 群友提供，作者 HAo Studio
+│   └── podcast.codaplugin       # 群友提供，作者 HAo Studio
 └── tools/
     ├── build_index.py      # 扫描插件、计算 SHA256、生成 index.json 与 index-ghproxy.json
     └── 一键更新.command      # 双击即可完成全部更新
@@ -91,6 +93,7 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-25**：新增网易云播客 1.0.0（群友提供，作者 HAo Studio；搜索、推荐、热门与分类节目，直接收听，扫码、网页或手机号登录后可读自己的订阅）。插件源现共 17 个。
 - **2026-12-25**：新增我的服务器 1.1.0（群友提供，作者 HAo Studio；连接自己的 Navidrome 和 Jellyfin 服务器听音乐，两个音源可同时登录，支持搜索、专辑、歌手、歌单、收藏与随机播放）。插件源现共 16 个。
 - **2026-12-25**：Apple Music 更新至 5.5.3（群友提供，作者锅小洋；见插件说明）。
 - **2026-12-24**：Apple Music 更新至 5.4.2（群友提供，作者锅小洋；见插件说明）。
