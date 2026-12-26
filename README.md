@@ -22,7 +22,7 @@ https://gh-proxy.org/raw.githubusercontent.com/meizijiu-18/coda-plugins/main/ind
 - 网易云音乐 1.1.0
 - 汽水音乐 1.1.1
 - QQ音乐 1.1.0
-- Spotify 1.0.0
+- Spotify 1.0.4
 - 酷我音乐 1.20.6（群友提供）
 - YouTube Music 1.2.9（群友提供，作者 FeoEarth）
 - Apple Music 5.5.3（作者锅小洋，群友提供）
@@ -32,8 +32,9 @@ https://gh-proxy.org/raw.githubusercontent.com/meizijiu-18/coda-plugins/main/ind
 - 映匣 2.4.0（群友提供，作者 Aloha）
 - Emby 1.0.6（群友提供，作者 FeoEarth）
 - YouTube 1.3.30（群友提供，作者 Aloha）
-- 我的服务器 1.1.0（群友提供，作者 HAo Studio）
+- 我的服务器 1.1.1（群友提供，作者 HAo Studio）
 - 网易云播客 1.0.0（群友提供，作者 HAo Studio）
+- WebDAV 网盘 1.0.0（群友提供，作者 HAo Studio）
 
 ## 目录结构
 
@@ -58,7 +59,8 @@ coda-plugins/
 │   ├── emby.codaplugin          # 群友提供，作者 FeoEarth
 │   ├── youtube.codaplugin       # 群友提供，作者 Aloha
 │   ├── myserver.codaplugin      # 群友提供，作者 HAo Studio
-│   └── podcast.codaplugin       # 群友提供，作者 HAo Studio
+│   ├── podcast.codaplugin       # 群友提供，作者 HAo Studio
+│   └── webdav.codaplugin        # 群友提供，作者 HAo Studio
 └── tools/
     ├── build_index.py      # 扫描插件、计算 SHA256、生成 index.json 与 index-ghproxy.json
     └── 一键更新.command      # 双击即可完成全部更新
@@ -93,6 +95,9 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-26**：新增 WebDAV 网盘 1.0.0（群友提供，作者 HAo Studio；连接自己的 WebDAV 网盘或 NAS 听音乐，坚果云、Nextcloud、群晖、AList 都可以，浏览文件夹、搜索全目录、同名歌词文件自动匹配）。插件源现共 18 个。
+- **2026-12-26**：Spotify 更新至 1.0.4（上游说明未变，应为内部修复）。
+- **2026-12-26**：我的服务器更新至 1.1.1（群友提供，作者 HAo Studio；上游说明未变，应为内部修复）。
 - **2026-12-25**：新增网易云播客 1.0.0（群友提供，作者 HAo Studio；搜索、推荐、热门与分类节目，直接收听，扫码、网页或手机号登录后可读自己的订阅）。插件源现共 17 个。
 - **2026-12-25**：新增我的服务器 1.1.0（群友提供，作者 HAo Studio；连接自己的 Navidrome 和 Jellyfin 服务器听音乐，两个音源可同时登录，支持搜索、专辑、歌手、歌单、收藏与随机播放）。插件源现共 16 个。
 - **2026-12-25**：Apple Music 更新至 5.5.3（群友提供，作者锅小洋；见插件说明）。
