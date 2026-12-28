@@ -31,7 +31,7 @@ https://gh-proxy.org/raw.githubusercontent.com/meizijiu-18/coda-plugins/main/ind
 - Bilibili 1.2.6（群友提供，作者 FeoEarth）
 - 映匣 2.4.0（群友提供，作者 Aloha）
 - Emby 1.0.6（群友提供，作者 FeoEarth）
-- YouTube 1.3.30（群友提供，作者 Aloha）
+- YouTube 1.3.31（群友提供，作者 Aloha）
 - 我的服务器 1.1.2（群友提供，作者 HAo Studio）
 - 网易云播客 1.0.1（群友提供，作者 HAo Studio）
 - WebDAV 网盘 1.0.0（群友提供，作者 HAo Studio）
@@ -95,6 +95,7 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-28**：YouTube 更新至 1.3.31（群友提供，作者 Aloha；上游说明未变，应为内部修复）。
 - **2026-12-28**：我的服务器更新至 1.1.2（群友提供，作者 HAo Studio；上游说明未变，应为内部修复）。
 - **2026-12-28**：Apple Music 更新至 5.6.0（群友提供，作者锅小洋；上游说明未变，应为内部修复）。
 - **2026-12-27**：网易云播客更新至 1.0.1（群友提供，作者 HAo Studio；上游说明未变，应为内部修复）。
