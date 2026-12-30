@@ -25,7 +25,7 @@ https://gh-proxy.org/raw.githubusercontent.com/meizijiu-18/coda-plugins/main/ind
 - Spotify 1.0.4
 - 酷我音乐 1.20.6（群友提供）
 - YouTube Music 1.2.9（群友提供，作者 FeoEarth）
-- Apple Music 5.8.4（作者锅小洋，群友提供）
+- Apple Music 5.8.6（作者锅小洋，群友提供）
 - 咪咕音乐 0.9.7（群友提供）
 - ASMR 基佬中心 1.0.0（纯杂耍）
 - Bilibili 1.2.6（群友提供，作者 FeoEarth）
@@ -95,6 +95,7 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-30**：Apple Music 更新至 5.8.6（群友提供，作者 锅小洋；上游说明未变，应为内部修复）。
 - **2026-12-30**：WebDAV 网盘 更新至 1.0.1（群友提供，作者 HAo Studio；上游说明未变，应为内部修复）。
 - **2026-12-30**：我的服务器 更新至 1.1.3（群友提供，作者 HAo Studio；上游说明未变，应为内部修复）。
 - **2026-12-30**：Apple Music 更新至 5.8.4（群友提供，作者 锅小洋；上游说明未变，应为内部修复）。
