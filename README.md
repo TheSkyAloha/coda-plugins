@@ -25,7 +25,7 @@ https://gh-proxy.org/raw.githubusercontent.com/meizijiu-18/coda-plugins/main/ind
 - Spotify 1.0.4
 - 酷我音乐 1.20.6（群友提供）
 - YouTube Music 1.2.9（群友提供，作者 FeoEarth）
-- Apple Music 5.8.6（作者锅小洋，群友提供）
+- Apple Music 5.9.1（作者锅小洋，群友提供）
 - 咪咕音乐 0.9.7（群友提供）
 - ASMR 基佬中心 1.0.0（纯杂耍）
 - Bilibili 1.2.6（群友提供，作者 FeoEarth）
@@ -34,7 +34,8 @@ https://gh-proxy.org/raw.githubusercontent.com/meizijiu-18/coda-plugins/main/ind
 - YouTube 1.3.31（群友提供，作者 Aloha）
 - 我的服务器 1.1.3（群友提供，作者 HAo Studio）
 - 网易云播客 1.0.1（群友提供，作者 HAo Studio）
-- WebDAV 网盘 1.0.1（群友提供，作者 HAo Studio）
+- WebDAV 网盘 1.0.2（群友提供，作者 HAo Studio）
+- 华为音乐 1.0.0
 
 ## 目录结构
 
@@ -60,7 +61,8 @@ coda-plugins/
 │   ├── youtube.codaplugin       # 群友提供，作者 Aloha
 │   ├── myserver.codaplugin      # 群友提供，作者 HAo Studio
 │   ├── podcast.codaplugin       # 群友提供，作者 HAo Studio
-│   └── webdav.codaplugin        # 群友提供，作者 HAo Studio
+│   ├── webdav.codaplugin        # 群友提供，作者 HAo Studio
+│   └── huawei.codaplugin
 └── tools/
     ├── build_index.py      # 扫描插件、计算 SHA256、生成 index.json 与 index-ghproxy.json
     └── 一键更新.command      # 双击即可完成全部更新
@@ -95,6 +97,9 @@ coda-plugins/
 
 ## 版本记录
 
+- **2026-12-31**：WebDAV 网盘 更新至 1.0.2（群友提供，作者 HAo Studio；浏览文件夹时子目录歌曲一并读出，mp4/mov 等视频文件也能当歌曲播放）。
+- **2026-12-31**：新增华为音乐 1.0.0（接入华为音乐，支持华为账号扫码与官方网页登录、曲库与歌单管理、歌曲/专辑/歌手/歌单搜索、标准至 Hi-Res 与空间音频播放、逐字歌词与翻译、红心收藏与听歌记录上报）。插件源现共 19 个。
+- **2026-12-31**：Apple Music 更新至 5.9.1（群友提供，作者 锅小洋；上游说明未变，应为内部修复）。
 - **2026-12-30**：Apple Music 更新至 5.8.6（群友提供，作者 锅小洋；上游说明未变，应为内部修复）。
 - **2026-12-30**：WebDAV 网盘 更新至 1.0.1（群友提供，作者 HAo Studio；上游说明未变，应为内部修复）。
 - **2026-12-30**：我的服务器 更新至 1.1.3（群友提供，作者 HAo Studio；上游说明未变，应为内部修复）。
